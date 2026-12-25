@@ -1,0 +1,19 @@
+name: "afanov"
+
+dp: "https://github.com/afanov.png"
+
+description: |
+  <p>
+    Later...
+  </p>
+  <br/>
+  <p>
+    You can find me on
+    <a href="https://github.com/afanov" target="_blank">
+      GitHub
+    </a>
+  </p>
+
+contact:
+  - title: github
+    url: https://github.com/afanov

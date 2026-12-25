@@ -1,0 +1,21 @@
+baseURL = "/"
+title = "afanov's blog"
+defaultContentLanguage = "en"
+
+enableRobotsTXT = true
+
+[permalinks.page]
+  posts = "/:year-:month-:day-:slug/"
+
+[taxonomies]
+  tag = "tags"
+
+[markup.highlight]
+  style = "monokai"
+  noClasses = true
+  lineNos = false
+  guessSyntax = true
+  tabWidth = 4
+
+[outputs]
+  home = ["HTML", "RSS"]
